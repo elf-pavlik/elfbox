@@ -16,15 +16,8 @@
       url = "github:jetify-com/devbox";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-    # Hyprland is pinned to the last rev that starts reliably.
-    # Upstream main (6e787199, 2026-11-19) dropped the null check on
-    # FULLSCREEN_WINDOW in IHyprRenderer::handleFullscreenSettings(), so any
-    # monitor whose EDID advertises HDR (our DP-1 does) crashes the compositor
-    # with a SIGSEGV on the first frame. Hyprland 0.57.2 in nixpkgs has the
-    # same bug. Drop the rev (and run `nix flake update hyprland`) once the
-    # null check is restored upstream.
     hyprland = {
-      url = "github:hyprwm/Hyprland/49b566a9780413a2498b7e8b925337ddb41a41a7";
+      url = "github:hyprwm/Hyprland";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     catppuccin = {
