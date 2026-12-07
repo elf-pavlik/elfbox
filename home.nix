@@ -54,6 +54,10 @@
     libnotify
     neovim
     nodejs
+    # Lean toolchain manager: proxies lean/lake/leanc into the profile and
+    # fetches toolchains into ~/.elan, which the VS Code Lean 4 + Infoview
+    # extension expects.
+    elan
     python3
     clang-tools
     gcc
@@ -87,6 +91,9 @@
     codegraph
     openspec
     opencode2
+    # ACP adapter so editors (e.g. the VS Code ACP Client extension) can drive
+    # pi via the Agent Client Protocol; wraps its own pinned pi on PATH.
+    pi-acp
   ];
 
   home.sessionVariables = {
@@ -107,6 +114,20 @@
   };
 
   xdg.configFile."nvim".source = ./nvim;
+
+  programs.vscode = {
+    enable = true;
+    profiles.default = {
+      # Settings stay editable in the GUI; declared keys are merged in on
+      # activation (declared wins) instead of linking a read-only file.
+      mutableUserSettings = true;
+      extensions = [ pkgs.vscode-extensions.vscodevim.vim ];
+      userSettings = {
+        "vim.useSystemClipboard" = true;
+        "vim.leader" = "<space>";
+      };
+    };
+  };
 
   programs.git = {
     enable = true;

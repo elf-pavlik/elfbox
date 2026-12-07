@@ -28,6 +28,8 @@
       "chromium-unwrapped"
       "widevine-cdm"
       "singal-desktop"
+      # Microsoft-branded VS Code build (unfree, MS marketplace)
+      "vscode"
     ];
 
   # Catppuccin is themed per-user in home.nix; keep the system module
