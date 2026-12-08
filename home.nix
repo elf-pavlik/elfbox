@@ -58,6 +58,10 @@
     # fetches toolchains into ~/.elan, which the VS Code Lean 4 + Infoview
     # extension expects.
     elan
+    # TUI alternative to the VS Code Infoview; lean-tui is the front-end and
+    # `lean-prism serve` the language server that streams proof graphs to it.
+    inputs.lean-tui.packages.${pkgs.stdenv.hostPlatform.system}.default
+    inputs.lean-prism.packages.${pkgs.stdenv.hostPlatform.system}.default
     python3
     clang-tools
     gcc

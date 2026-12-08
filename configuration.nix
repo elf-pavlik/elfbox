@@ -51,6 +51,11 @@
       "nix-command"
       "flakes"
     ];
+    # wvhulle's cache: prebuilt lean-tui, lean-prism and the Lean toolchains
+    # they depend on (see flake.nix). Signing key pins the origin; these are
+    # appended to the defaults (cache.nixos.org).
+    substituters = [ "https://wvhulle.cachix.org" ];
+    trusted-public-keys = [ "wvhulle.cachix.org-1:heXx8DZMiRsKUx6l1TxNoF+Nmtmz66QEdsonQzc1ir0=" ];
   };
   hardware.keyboard.zsa.enable = true;
 

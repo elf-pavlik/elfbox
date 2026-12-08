@@ -37,6 +37,15 @@
     rex = {
       url = "https://pkgs.superlogical.com/rex/nix/preview.tar.gz";
     };
+    # Lean TUI infoview + the Lean-Prism language server it streams graphs from.
+    # Both build for x86_64-linux only; they share wvhulle's binary cache
+    # (added to nix.settings in configuration.nix).
+    lean-tui = {
+      url = "git+https://codeberg.org/wvhulle/lean-tui";
+    };
+    lean-prism = {
+      url = "git+https://codeberg.org/wvhulle/lean-prism";
+    };
   };
 
   outputs =
@@ -48,8 +57,15 @@
     }@inputs:
     {
       nixConfig = {
-        extra-substituters = [ "https://cache.numtide.com" ];
-        extra-trusted-public-keys = [ "niks3.numtide.com-1:DTx8wZduET09hRmMtKdQDxNNthLQETkc/yaX7M4qK0g=" ];
+        extra-substituters = [
+          "https://cache.numtide.com"
+          # prebuilt lean-tui / lean-prism (and their Lean toolchains)
+          "https://wvhulle.cachix.org"
+        ];
+        extra-trusted-public-keys = [
+          "niks3.numtide.com-1:DTx8wZduET09hRmMtKdQDxNNthLQETkc/yaX7M4qK0g="
+          "wvhulle.cachix.org-1:heXx8DZMiRsKUx6l1TxNoF+Nmtmz66QEdsonQzc1ir0="
+        ];
       };
       nixosConfigurations.elfbox = nixpkgs.lib.nixosSystem {
         specialArgs = inputs;

@@ -82,6 +82,21 @@
         "type": "github"
       }
     },
+    "crane": {
+      "locked": {
+        "lastModified": 1769287525,
+        "narHash": "sha256-gABuYA6BzoRMLuPaeO5p7SLrpd4qExgkwEmYaYQY4bM=",
+        "owner": "ipetkov",
+        "repo": "crane",
+        "rev": "0314e365877a85c9e5758f9ea77a9972afbb4c21",
+        "type": "github"
+      },
+      "original": {
+        "owner": "ipetkov",
+        "repo": "crane",
+        "type": "github"
+      }
+    },
     "delta": {
       "inputs": {
         "nixpkgs": [
@@ -140,6 +155,42 @@
       }
     },
     "flake-parts": {
+      "inputs": {
+        "nixpkgs-lib": "nixpkgs-lib"
+      },
+      "locked": {
+        "lastModified": 1765835352,
+        "narHash": "sha256-XswHlK/Qtjasvhd1nOa1e8MgZ8GS//jBoTqWtrS1Giw=",
+        "owner": "hercules-ci",
+        "repo": "flake-parts",
+        "rev": "a34fae9c08a15ad73f295041fec82323541400a9",
+        "type": "github"
+      },
+      "original": {
+        "owner": "hercules-ci",
+        "repo": "flake-parts",
+        "type": "github"
+      }
+    },
+    "flake-parts_2": {
+      "inputs": {
+        "nixpkgs-lib": "nixpkgs-lib_2"
+      },
+      "locked": {
+        "lastModified": 1765835352,
+        "narHash": "sha256-XswHlK/Qtjasvhd1nOa1e8MgZ8GS//jBoTqWtrS1Giw=",
+        "owner": "hercules-ci",
+        "repo": "flake-parts",
+        "rev": "a34fae9c08a15ad73f295041fec82323541400a9",
+        "type": "github"
+      },
+      "original": {
+        "owner": "hercules-ci",
+        "repo": "flake-parts",
+        "type": "github"
+      }
+    },
+    "flake-parts_3": {
       "inputs": {
         "nixpkgs-lib": [
           "llm-agents",
@@ -516,10 +567,264 @@
         "type": "github"
       }
     },
+    "lean-prism": {
+      "inputs": {
+        "lean-prism-lean-v4-31-0": "lean-prism-lean-v4-31-0",
+        "lean-prism-lean-v4-33-0": "lean-prism-lean-v4-33-0",
+        "lean4-nix": "lean4-nix",
+        "nixpkgs": [
+          "lean-prism",
+          "lean4-nix",
+          "nixpkgs"
+        ],
+        "weir": "weir"
+      },
+      "locked": {
+        "lastModified": 1795177534,
+        "narHash": "sha256-aeWx/9Hz/+e0DxKJcPFaTDtZUDCJp2D4AFIuyAhuuBk=",
+        "ref": "refs/heads/main",
+        "rev": "a2f6e0dd2ab38e49f7d70b7bf3ebac5cafac217a",
+        "revCount": 231,
+        "type": "git",
+        "url": "https://codeberg.org/wvhulle/lean-prism"
+      },
+      "original": {
+        "type": "git",
+        "url": "https://codeberg.org/wvhulle/lean-prism"
+      }
+    },
+    "lean-prism-lean-v4-31-0": {
+      "inputs": {
+        "lean4-nix": [
+          "lean-prism",
+          "lean4-nix"
+        ],
+        "nixpkgs": [
+          "lean-prism",
+          "lean-prism-lean-v4-31-0",
+          "lean4-nix",
+          "nixpkgs"
+        ],
+        "weir": [
+          "lean-prism",
+          "weir"
+        ]
+      },
+      "locked": {
+        "lastModified": 1793465653,
+        "narHash": "sha256-zIC/E2o49Qta4c0FqCMWIu+Y8YZMusdSEPtW2chs8/4=",
+        "ref": "lean/v4.31.0",
+        "rev": "3de72851fb304475675df083d018c95ebf415f56",
+        "revCount": 225,
+        "type": "git",
+        "url": "https://codeberg.org/wvhulle/lean-prism"
+      },
+      "original": {
+        "ref": "lean/v4.31.0",
+        "type": "git",
+        "url": "https://codeberg.org/wvhulle/lean-prism"
+      }
+    },
+    "lean-prism-lean-v4-31-0_2": {
+      "inputs": {
+        "lean4-nix": [
+          "lean-tui",
+          "lean-prism",
+          "lean4-nix"
+        ],
+        "nixpkgs": [
+          "lean-tui",
+          "lean-prism",
+          "lean-prism-lean-v4-31-0",
+          "lean4-nix",
+          "nixpkgs"
+        ],
+        "weir": [
+          "lean-tui",
+          "lean-prism",
+          "weir"
+        ]
+      },
+      "locked": {
+        "lastModified": 1793465653,
+        "narHash": "sha256-zIC/E2o49Qta4c0FqCMWIu+Y8YZMusdSEPtW2chs8/4=",
+        "ref": "lean/v4.31.0",
+        "rev": "3de72851fb304475675df083d018c95ebf415f56",
+        "revCount": 225,
+        "type": "git",
+        "url": "https://codeberg.org/wvhulle/lean-prism"
+      },
+      "original": {
+        "ref": "lean/v4.31.0",
+        "type": "git",
+        "url": "https://codeberg.org/wvhulle/lean-prism"
+      }
+    },
+    "lean-prism-lean-v4-33-0": {
+      "inputs": {
+        "lean4-nix": [
+          "lean-prism",
+          "lean4-nix"
+        ],
+        "nixpkgs": [
+          "lean-prism",
+          "lean-prism-lean-v4-33-0",
+          "lean4-nix",
+          "nixpkgs"
+        ],
+        "weir": [
+          "lean-prism",
+          "weir"
+        ]
+      },
+      "locked": {
+        "lastModified": 1793465653,
+        "narHash": "sha256-G5InoUQs0cPaN2SvH5pz1/yrv0SGsvHxuFrycrxBoGQ=",
+        "ref": "lean/v4.33.0",
+        "rev": "66fa2e2f5a9cdbc3eff524b97f3e7f5529328c1a",
+        "revCount": 226,
+        "type": "git",
+        "url": "https://codeberg.org/wvhulle/lean-prism"
+      },
+      "original": {
+        "ref": "lean/v4.33.0",
+        "type": "git",
+        "url": "https://codeberg.org/wvhulle/lean-prism"
+      }
+    },
+    "lean-prism-lean-v4-33-0_2": {
+      "inputs": {
+        "lean4-nix": [
+          "lean-tui",
+          "lean-prism",
+          "lean4-nix"
+        ],
+        "nixpkgs": [
+          "lean-tui",
+          "lean-prism",
+          "lean-prism-lean-v4-33-0",
+          "lean4-nix",
+          "nixpkgs"
+        ],
+        "weir": [
+          "lean-tui",
+          "lean-prism",
+          "weir"
+        ]
+      },
+      "locked": {
+        "lastModified": 1793465653,
+        "narHash": "sha256-G5InoUQs0cPaN2SvH5pz1/yrv0SGsvHxuFrycrxBoGQ=",
+        "ref": "lean/v4.33.0",
+        "rev": "66fa2e2f5a9cdbc3eff524b97f3e7f5529328c1a",
+        "revCount": 226,
+        "type": "git",
+        "url": "https://codeberg.org/wvhulle/lean-prism"
+      },
+      "original": {
+        "ref": "lean/v4.33.0",
+        "type": "git",
+        "url": "https://codeberg.org/wvhulle/lean-prism"
+      }
+    },
+    "lean-prism_2": {
+      "inputs": {
+        "lean-prism-lean-v4-31-0": "lean-prism-lean-v4-31-0_2",
+        "lean-prism-lean-v4-33-0": "lean-prism-lean-v4-33-0_2",
+        "lean4-nix": [
+          "lean-tui",
+          "lean4-nix"
+        ],
+        "nixpkgs": [
+          "lean-tui",
+          "lean-prism",
+          "lean4-nix",
+          "nixpkgs"
+        ],
+        "weir": "weir_2"
+      },
+      "locked": {
+        "lastModified": 1795177534,
+        "narHash": "sha256-aeWx/9Hz/+e0DxKJcPFaTDtZUDCJp2D4AFIuyAhuuBk=",
+        "ref": "main",
+        "rev": "a2f6e0dd2ab38e49f7d70b7bf3ebac5cafac217a",
+        "revCount": 231,
+        "type": "git",
+        "url": "https://codeberg.org/wvhulle/lean-prism"
+      },
+      "original": {
+        "ref": "main",
+        "type": "git",
+        "url": "https://codeberg.org/wvhulle/lean-prism"
+      }
+    },
+    "lean-tui": {
+      "inputs": {
+        "crane": "crane",
+        "lean-prism": "lean-prism_2",
+        "lean4-nix": "lean4-nix_2",
+        "nixpkgs": "nixpkgs_2",
+        "rust-overlay": "rust-overlay"
+      },
+      "locked": {
+        "lastModified": 1795177583,
+        "narHash": "sha256-s9saUqKHSKfylN2Lb7oOB2jxlzmPH4d1zV8fde5ufP4=",
+        "ref": "refs/heads/main",
+        "rev": "889a923e1adc3d5dbeffd24854d66ff384d52f61",
+        "revCount": 214,
+        "type": "git",
+        "url": "https://codeberg.org/wvhulle/lean-tui"
+      },
+      "original": {
+        "type": "git",
+        "url": "https://codeberg.org/wvhulle/lean-tui"
+      }
+    },
+    "lean4-nix": {
+      "inputs": {
+        "flake-parts": "flake-parts",
+        "nixpkgs": "nixpkgs"
+      },
+      "locked": {
+        "lastModified": 1791479610,
+        "narHash": "sha256-o9izTy5h4lNu8jSVisbMgc/whwf104Y6evqLmVBu1ig=",
+        "owner": "lenianiva",
+        "repo": "lean4-nix",
+        "rev": "0fca9460b735b6c48d48de5d526b656f4607fd8f",
+        "type": "github"
+      },
+      "original": {
+        "owner": "lenianiva",
+        "repo": "lean4-nix",
+        "type": "github"
+      }
+    },
+    "lean4-nix_2": {
+      "inputs": {
+        "flake-parts": "flake-parts_2",
+        "nixpkgs": [
+          "lean-tui",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1791479610,
+        "narHash": "sha256-o9izTy5h4lNu8jSVisbMgc/whwf104Y6evqLmVBu1ig=",
+        "owner": "lenianiva",
+        "repo": "lean4-nix",
+        "rev": "0fca9460b735b6c48d48de5d526b656f4607fd8f",
+        "type": "github"
+      },
+      "original": {
+        "owner": "lenianiva",
+        "repo": "lean4-nix",
+        "type": "github"
+      }
+    },
     "llm-agents": {
       "inputs": {
         "bun2nix": "bun2nix",
-        "flake-parts": "flake-parts",
+        "flake-parts": "flake-parts_3",
         "nixpkgs": [
           "nixpkgs"
         ],
@@ -541,17 +846,47 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1796087880,
-        "narHash": "sha256-P2MPChVGraSc3Lt8RCUpTwu07reSinLxqmVV/rzq2io=",
+        "lastModified": 1765779637,
+        "narHash": "sha256-KJ2wa/BLSrTqDjbfyNx70ov/HdgNBCBBSQP3BIzKnv4=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+        "rev": "1306659b587dc277866c7b69eb97e5f07864d8c4",
         "type": "github"
       },
       "original": {
         "owner": "nixos",
         "ref": "nixos-unstable",
         "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs-lib": {
+      "locked": {
+        "lastModified": 1765674936,
+        "narHash": "sha256-k00uTP4JNfmejrCLJOwdObYC9jHRrr/5M/a/8L2EIdo=",
+        "owner": "nix-community",
+        "repo": "nixpkgs.lib",
+        "rev": "2075416fcb47225d9b68ac469a5c4801a9c4dd85",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-community",
+        "repo": "nixpkgs.lib",
+        "type": "github"
+      }
+    },
+    "nixpkgs-lib_2": {
+      "locked": {
+        "lastModified": 1765674936,
+        "narHash": "sha256-k00uTP4JNfmejrCLJOwdObYC9jHRrr/5M/a/8L2EIdo=",
+        "owner": "nix-community",
+        "repo": "nixpkgs.lib",
+        "rev": "2075416fcb47225d9b68ac469a5c4801a9c4dd85",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-community",
+        "repo": "nixpkgs.lib",
         "type": "github"
       }
     },
@@ -571,6 +906,38 @@
       }
     },
     "nixpkgs_2": {
+      "locked": {
+        "lastModified": 1769170682,
+        "narHash": "sha256-oMmN1lVQU0F0W2k6OI3bgdzp2YOHWYUAw79qzDSjenU=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "c5296fdd05cfa2c187990dd909864da9658df755",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs_3": {
+      "locked": {
+        "lastModified": 1796087880,
+        "narHash": "sha256-P2MPChVGraSc3Lt8RCUpTwu07reSinLxqmVV/rzq2io=",
+        "owner": "nixos",
+        "repo": "nixpkgs",
+        "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nixos",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs_4": {
       "locked": {
         "lastModified": 1789632929,
         "narHash": "sha256-j08lBbqaYwjsW0xy6Dh4MNZpQ/oSvLU1MLAo38OXphM=",
@@ -607,7 +974,7 @@
     },
     "rex": {
       "inputs": {
-        "nixpkgs": "nixpkgs_2"
+        "nixpkgs": "nixpkgs_4"
       },
       "locked": {
         "lastModified": 1796424617,
@@ -627,10 +994,33 @@
         "devbox": "devbox",
         "home-manager": "home-manager",
         "hyprland": "hyprland",
+        "lean-prism": "lean-prism",
+        "lean-tui": "lean-tui",
         "llm-agents": "llm-agents",
-        "nixpkgs": "nixpkgs",
+        "nixpkgs": "nixpkgs_3",
         "nixpkgs-zed": "nixpkgs-zed",
         "rex": "rex"
+      }
+    },
+    "rust-overlay": {
+      "inputs": {
+        "nixpkgs": [
+          "lean-tui",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1770001842,
+        "narHash": "sha256-ZAyTeILfdWwDp1nuF0RK3McBduMi49qnJvrS+3Ezpac=",
+        "owner": "oxalica",
+        "repo": "rust-overlay",
+        "rev": "5018343419ea808f8a413241381976b7e60951f2",
+        "type": "github"
+      },
+      "original": {
+        "owner": "oxalica",
+        "repo": "rust-overlay",
+        "type": "github"
       }
     },
     "systems": {
@@ -676,6 +1066,36 @@
         "owner": "nix-systems",
         "repo": "default",
         "type": "github"
+      }
+    },
+    "weir": {
+      "locked": {
+        "lastModified": 1792760773,
+        "narHash": "sha256-KE+wjNcVcLxapkswlbvDVUyCeA/lRi8ThyyBynZjILc=",
+        "ref": "refs/heads/main",
+        "rev": "c4bda6d4a31c1cdf909ab6e9c0edc96f665fed6f",
+        "revCount": 9,
+        "type": "git",
+        "url": "https://codeberg.org/wvhulle/weir"
+      },
+      "original": {
+        "type": "git",
+        "url": "https://codeberg.org/wvhulle/weir"
+      }
+    },
+    "weir_2": {
+      "locked": {
+        "lastModified": 1792760773,
+        "narHash": "sha256-KE+wjNcVcLxapkswlbvDVUyCeA/lRi8ThyyBynZjILc=",
+        "ref": "refs/heads/main",
+        "rev": "c4bda6d4a31c1cdf909ab6e9c0edc96f665fed6f",
+        "revCount": 9,
+        "type": "git",
+        "url": "https://codeberg.org/wvhulle/weir"
+      },
+      "original": {
+        "type": "git",
+        "url": "https://codeberg.org/wvhulle/weir"
       }
     },
     "xdph": {
