@@ -5,6 +5,12 @@
   ...
 }:
 
+let
+  # Build the qutebrowser extension with Harper fetched as a pinned dependency
+  # (instead of storing vendored Harper code and generated bundles in git).
+  harperExt = import "${inputs.quitebrowser-ext}/harper/default.nix" { inherit pkgs; };
+in
+
 {
   imports = [
     inputs.catppuccin.homeModules.catppuccin
@@ -736,7 +742,7 @@ return config
         # Restart every qutebrowser process after changing this.
         "QTWEBENGINE_REMOTE_DEBUGGING": "127.0.0.1:9222",
       };
-      config.source("${inputs.quitebrowser-ext}/harper/register.py");
+      config.source("${harperExt}/harper/register.py");
     '';
     settings = {
       tabs.show = "never";

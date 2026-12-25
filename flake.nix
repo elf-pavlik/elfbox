@@ -46,7 +46,7 @@
     lean-prism = {
       url = "git+https://codeberg.org/wvhulle/lean-prism";
     };
-    # qutebrowser extensions (currently the Harper injection PoC).
+    # qutebrowser extensions (Harper grammar checker).
     quitebrowser-ext = {
       url = "github:elf-pavlik/quitebrowser-ext";
       flake = false;
