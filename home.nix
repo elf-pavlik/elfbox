@@ -82,6 +82,7 @@
     bun
     signal-desktop
     sysstat
+    nogon
     openshift
     ragenix
     openshell
@@ -323,6 +324,34 @@ return config
 
   services.swaync = {
     enable = true;
+  };
+
+  # Nogon (formerly Hister) web history search server and the qutebrowser
+  # companion that captures rendered pages via Qt WebEngine DevTools.
+  systemd.user.services.nogon-server = {
+    Unit = {
+      Description = "Nogon web history server";
+      After = [ "network.target" ];
+    };
+    Service = {
+      ExecStart = "${lib.getExe pkgs.nogon} listen";
+      Restart = "on-failure";
+    };
+    Install.WantedBy = [ "default.target" ];
+  };
+
+  systemd.user.services.nogon-companion-qutebrowser = {
+    Unit = {
+      Description = "Nogon qutebrowser companion";
+      After = [ "nogon-server.service" ];
+      Wants = [ "nogon-server.service" ];
+    };
+    Service = {
+      ExecStart = "${lib.getExe pkgs.nogon} companion qutebrowser";
+      Restart = "on-failure";
+      RestartSec = 5;
+    };
+    Install.WantedBy = [ "default.target" ];
   };
 
   programs.mpvpaper.enable = true;
@@ -703,6 +732,9 @@ return config
     extraConfig = ''
       c.qt.environ = {
         "QTWEBENGINE_FORCE_USE_GBM": "0",
+        # Loopback-only DevTools endpoint used by `nogon companion qutebrowser`.
+        # Restart every qutebrowser process after changing this.
+        "QTWEBENGINE_REMOTE_DEBUGGING": "127.0.0.1:9222",
       };
     '';
     settings = {
