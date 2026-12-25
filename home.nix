@@ -743,6 +743,7 @@ return config
         "QTWEBENGINE_REMOTE_DEBUGGING": "127.0.0.1:9222",
       };
       config.source("${harperExt}/harper/register.py");
+      config.source("${inputs.quitebrowser-ext}/activitywatch/register.py");
     '';
     settings = {
       tabs.show = "never";

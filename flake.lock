@@ -1025,11 +1025,11 @@
     "quitebrowser-ext": {
       "flake": false,
       "locked": {
-        "lastModified": 1798229163,
-        "narHash": "sha256-mbm5/ZDH9B4aAG347SbH32JBeK8stWCa3s11QmNcmKI=",
+        "lastModified": 1798229985,
+        "narHash": "sha256-HUBXCSemwW3rb9EvgMCtAt7eghX5b5jbFy0JTUNEyrk=",
         "owner": "elf-pavlik",
         "repo": "quitebrowser-ext",
-        "rev": "2019d464df049cb57263498f8f922a42d18be67e",
+        "rev": "39e208fe6d3c386b5acb41961b6831b8979e1f09",
         "type": "github"
       },
       "original": {
