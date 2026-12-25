@@ -270,6 +270,16 @@ return config
     enable = true;
   };
 
+  # ActivityWatch time tracker: aw-server plus a single Wayland watcher that
+  # reports both focused window and AFK status (Hyprland supports the required
+  # wlr-foreign-toplevel-management and ext-idle-notify-v1 protocols).
+  services.activitywatch = {
+    enable = true;
+    watchers.aw-watcher-window-wayland = {
+      package = pkgs.aw-watcher-window-wayland;
+    };
+  };
+
   # Rex: install the CLI (plus terminfo and ssh guard, programs.ssh is already on)
   # and keep a personal server running as this account.
   programs.rex.enable = true;
