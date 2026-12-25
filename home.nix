@@ -17,6 +17,7 @@ in
     inputs.rex.homeManagerModules.default
     # official Delta package (flake input) + keychain D-Bus shim
     ./delta.nix
+    ./activitywatch.nix
   ];
   # Home Manager needs a bit of information about you and the
   # paths it should manage.
