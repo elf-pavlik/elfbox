@@ -736,6 +736,7 @@ return config
         # Restart every qutebrowser process after changing this.
         "QTWEBENGINE_REMOTE_DEBUGGING": "127.0.0.1:9222",
       };
+      config.source("${inputs.quitebrowser-ext}/harper/register.py");
     '';
     settings = {
       tabs.show = "never";
